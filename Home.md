@@ -9,12 +9,19 @@ ACTUAL FILE IS FORMATTED USING _LABEL TAG &PARAGRAPH TAG _
 **HTML**
 
 `<form id="contactform">`
+
 `<input type="text" name="name" id="name" required>`
+
 `<input type="text" name="company" id="company">`
+
 `<input type="text" name="email" id="email" required>`
+
 `<input type="text" name="phone" id="phone">`
+
 `<textarea name="message" id="message" rows="5" required></textarea>`
+
 `<button type="submit">Submit</button>`
+
 `</form>`
 
 
@@ -35,7 +42,9 @@ Simply this means that when we click on submit button submitForm methid will wil
 **JS**
 
 `function submitForm(e) {`
+
 	`e.preventDefault();`
+
 `}` 
 
 
